@@ -1,7 +1,7 @@
 # Features
 
 Product-level feature ideas captured during brainstorming. Each entry
-points at a standalone file under `.claude/features/<slug>.md` with the
+points at a standalone file under `.nightshift/features/<slug>.md` with the
 full design sketch. Check this index before proposing new feature
 directions in the same territory.
 

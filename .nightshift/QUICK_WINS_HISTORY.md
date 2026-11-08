@@ -11,7 +11,7 @@ findings, reverted approaches, benchmarks, the commit or scope it
 landed in. Negative-knowledge findings (approaches attempted and
 reverted, with the reason) are the most valuable content here for
 preventing re-attempts; consider promoting those into the relevant
-`.claude/patterns/<slug>.md` Cautionary tales section when touching
+`.nightshift/patterns/<slug>.md` Cautionary tales section when touching
 the pattern doc, leaving a one-line redirect here if cross-referenced.
 
 ## Cross-reference resolution

@@ -2,7 +2,7 @@
 
 Known bugs awaiting attention. Short entries live here; bugs that need
 more than a few lines of description graduate to a dedicated file under
-`.claude/bugs/<slug>.md`.
+`.nightshift/bugs/<slug>.md`.
 
 This file is **one of four repo-local indexes** Claude reads on every
 session start (alongside `QUICK_WINS.md`, `FEATURES.md`, `PATTERNS.md`).

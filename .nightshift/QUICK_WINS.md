@@ -10,7 +10,7 @@ invent as work emerges. When a quick win lands, append a shipped-note
 entry to [`QUICK_WINS_HISTORY.md`](QUICK_WINS_HISTORY.md); do not move
 it within this file. Negative-knowledge findings (approaches attempted
 and reverted) are first-class promotion candidates from the history
-into the relevant `.claude/patterns/<slug>.md` Cautionary tales sections.
+into the relevant `.nightshift/patterns/<slug>.md` Cautionary tales sections.
 
 Capture shorthand: name the refactor, describe the current smell in a
 sentence or two, sketch the preferred shape. A reader should be able to

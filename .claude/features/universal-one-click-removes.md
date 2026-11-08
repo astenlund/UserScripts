@@ -62,5 +62,3 @@ that conversation.
   signature (button order, modal shape) is available.
 - Whether the app ever reuses the same modal shape for a
   non-remove destructive action that the string match must exclude.
-
-**Requires:** none.

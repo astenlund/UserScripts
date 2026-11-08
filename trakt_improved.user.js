@@ -3567,7 +3567,7 @@
     const ACCOUNT_LIMIT_STATUS = 420;
 
     // --- Manage-lists drawer takeover ---
-    // Spec: .claude/features/manage-lists-row-takeover.md. The drawer
+    // Spec: .nightshift/features/manage-lists-row-takeover.md. The drawer
     // misreports quick-list membership after script writes (its query
     // cache has no drivable invalidation channel), so the script owns
     // the two quick-list rows outright: display corrected from the

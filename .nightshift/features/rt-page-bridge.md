@@ -1,4 +1,4 @@
-# RT page bridge: link verification and score hydration
+# RT page bridge
 
 Status: signed off 2026-08-05 23:50, content: 88e15e6f
 
